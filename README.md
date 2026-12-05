@@ -72,14 +72,6 @@ experiments/analysis.ipynb    results exploration
 results/                      generated outputs
 ```
 
-## Results
-
-*Fill this in after running `python -m src.train && python -m src.evaluate`.* Paste the table
-from `results/metrics.csv` and the paired differences, and report them as they are, including
-if a baseline wins. Because conversions are rare (~3–4 per campaign) and reward is lumpy,
-differences smaller than ~2 paired standard errors should not be called real.
-Training is stochastic: re-run with different `seed` values to see run-to-run variation.
-
 ## Assumptions and limitations
 
 * **Synthetic world.** CTR/CVR, competitor behaviour and noise levels are my modelling choices.
